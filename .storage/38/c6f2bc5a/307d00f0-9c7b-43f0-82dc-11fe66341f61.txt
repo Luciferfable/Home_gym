@@ -1,0 +1,52 @@
+$ pnpm run build
+
+> healthvibe-wellness-app@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+src/components/ui/breadcrumb.tsx(2,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+src/components/ui/button.tsx(2,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+src/components/ui/form.tsx(3,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+src/components/ui/sidebar.tsx(2,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+vite.config.ts(2,19): error TS2307: Cannot find module '@vitejs/plugin-react-swc' or its corresponding type declarations.
+vite.config.ts(4,35): error TS2307: Cannot find module '@metagptx/vite-plugin-source-locator' or its corresponding type declarations.
+vite.config.ts(7,29): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to parameter of type 'UserConfigExport'.
+      Type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to type 'UserConfigFnObject'.
+        Type 'UserConfigExport' is not assignable to type 'UserConfig'.
+          Type 'Promise<UserConfig>' has no properties in common with type 'UserConfig'.
+ ELIFECYCLE  Command failed with exit code 1.
+$ pnpm add @radix-ui/react-slot @vitejs/plugin-react-swc @metagptx/vite-plugin-source-locator
+
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 3, reused 0, downloaded 0, added 0
+Progress: resolved 22, reused 19, downloaded 0, added 0
+ WARN  deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 57, reused 56, downloaded 1, added 0
+Progress: resolved 388, reused 384, downloaded 1, added 0
+ WARN  6 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2, rollup-plugin-terser@7.0.2
+Progress: resolved 470, reused 408, downloaded 11, added 0
+Packages: +31 -2
++++++++++++++++++++++++++++++++--
+Progress: resolved 470, reused 408, downloaded 12, added 24
+Progress: resolved 470, reused 408, downloaded 13, added 31, done
+ WARN  Issues with peer dependencies found
+.
+└─┬ @metagptx/vite-plugin-source-locator 0.0.6
+  └─┬ rollup-plugin-terser 7.0.2
+    └── ✕ unmet peer rollup@^2.0.0: found 4.48.0
+
+dependencies:
++ @metagptx/vite-plugin-source-locator 0.0.6
++ @radix-ui/react-slot 1.2.3
++ @vitejs/plugin-react-swc 4.0.1
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: @metagptx/vite-plugin-source-locator, @swc/core.    │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 8.8s using pnpm v10.15.0

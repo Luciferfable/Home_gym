@@ -1,0 +1,30 @@
+$ pnpm install @supabase/supabase-js
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 44, reused 43, downloaded 0, added 0
+ WARN  deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 235, reused 234, downloaded 1, added 0
+Progress: resolved 462, reused 416, downloaded 4, added 0
+ WARN  6 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2, rollup-plugin-terser@7.0.2
+Packages: +13
++++++++++++++
+Progress: resolved 484, reused 431, downloaded 4, added 4
+Progress: resolved 484, reused 431, downloaded 4, added 13, done
+ WARN  Issues with peer dependencies found
+.
+└─┬ @metagptx/vite-plugin-source-locator 0.0.6
+  └─┬ rollup-plugin-terser 7.0.2
+    └── ✕ unmet peer rollup@^2.0.0: found 4.48.0
+
+dependencies:
++ @supabase/supabase-js 2.56.0
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: @metagptx/vite-plugin-source-locator, @swc/core,    │
+│   esbuild.                                                                   │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 6s using pnpm v10.15.0

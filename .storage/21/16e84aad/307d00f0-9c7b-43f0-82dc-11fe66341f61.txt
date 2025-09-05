@@ -1,0 +1,149 @@
+$ cd /workspace/shadcn-ui
+$ cd /workspace/shadcn-ui && pnpm i && pnpm run lint
+
+ WARN  Ignoring broken lockfile at /workspace/shadcn-ui/node_modules/.pnpm: Lockfile /workspace/shadcn-ui/node_modules/.pnpm/lock.yaml not compatible with current pnpm
+ WARN  Ignoring broken lockfile at /workspace/shadcn-ui: Lockfile /workspace/shadcn-ui/pnpm-lock.yaml not compatible with current pnpm
+Progress: resolved 1, reused 0, downloaded 0, added 0
+ ERR_PNPM_FETCH_404  GET https://registry.npmjs.org/@radix-ui%2Freact-sheet: Not Found - 404
+
+This error happened while installing a direct dependency of /workspace/shadcn-ui
+
+@radix-ui/react-sheet is not in the npm registry, or you have no permission to fetch it.
+
+No authorization header was set for the request.
+$ cd /workspace/shadcn-ui && pnpm i && pnpm run lint
+
+ WARN  Ignoring broken lockfile at /workspace/shadcn-ui/node_modules/.pnpm: Lockfile /workspace/shadcn-ui/node_modules/.pnpm/lock.yaml not compatible with current pnpm
+ WARN  Ignoring broken lockfile at /workspace/shadcn-ui: Lockfile /workspace/shadcn-ui/pnpm-lock.yaml not compatible with current pnpm
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 26, reused 13, downloaded 10, added 0
+ WARN  deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 47, reused 21, downloaded 23, added 0
+Progress: resolved 54, reused 27, downloaded 24, added 0
+Progress: resolved 59, reused 28, downloaded 25, added 0
+Progress: resolved 61, reused 30, downloaded 27, added 0
+Progress: resolved 63, reused 30, downloaded 27, added 0
+Progress: resolved 98, reused 57, downloaded 31, added 0
+Progress: resolved 124, reused 78, downloaded 40, added 0
+Progress: resolved 153, reused 104, downloaded 44, added 0
+Progress: resolved 180, reused 123, downloaded 52, added 0
+Progress: resolved 225, reused 161, downloaded 56, added 0
+Progress: resolved 242, reused 179, downloaded 56, added 0
+Progress: resolved 274, reused 207, downloaded 60, added 0
+Progress: resolved 310, reused 234, downloaded 71, added 0
+Progress: resolved 342, reused 251, downloaded 75, added 0
+Progress: resolved 386, reused 259, downloaded 81, added 0
+Progress: resolved 408, reused 281, downloaded 84, added 0
+Progress: resolved 422, reused 291, downloaded 85, added 0
+Progress: resolved 427, reused 291, downloaded 89, added 0
+ WARN  5 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2
+Packages: +392
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 433, reused 294, downloaded 93, added 0
+Progress: resolved 433, reused 294, downloaded 94, added 0
+Progress: resolved 433, reused 294, downloaded 95, added 0
+Progress: resolved 433, reused 294, downloaded 96, added 4
+Progress: resolved 433, reused 294, downloaded 96, added 13
+Progress: resolved 433, reused 294, downloaded 96, added 18
+Progress: resolved 433, reused 294, downloaded 96, added 23
+Progress: resolved 433, reused 294, downloaded 96, added 25
+Progress: resolved 433, reused 294, downloaded 97, added 36
+Progress: resolved 433, reused 294, downloaded 97, added 47
+Progress: resolved 433, reused 294, downloaded 98, added 53
+Progress: resolved 433, reused 294, downloaded 98, added 74
+Progress: resolved 433, reused 294, downloaded 98, added 92
+Progress: resolved 433, reused 294, downloaded 98, added 125
+Progress: resolved 433, reused 294, downloaded 98, added 143
+Progress: resolved 433, reused 294, downloaded 98, added 144
+Progress: resolved 433, reused 294, downloaded 98, added 152
+Progress: resolved 433, reused 294, downloaded 98, added 157
+Progress: resolved 433, reused 294, downloaded 98, added 160
+Progress: resolved 433, reused 294, downloaded 98, added 161
+Progress: resolved 433, reused 294, downloaded 98, added 162
+Progress: resolved 433, reused 294, downloaded 98, added 163, done
+
+dependencies:
++ @hookform/resolvers 3.10.0 (5.2.1 is available)
++ @radix-ui/react-accordion 1.2.12
++ @radix-ui/react-alert-dialog 1.1.15
++ @radix-ui/react-aspect-ratio 1.1.7
++ @radix-ui/react-avatar 1.1.10
++ @radix-ui/react-checkbox 1.3.3
++ @radix-ui/react-collapsible 1.1.12
++ @radix-ui/react-context-menu 2.2.16
++ @radix-ui/react-dialog 1.1.15
++ @radix-ui/react-dropdown-menu 2.1.16
++ @radix-ui/react-hover-card 1.1.15
++ @radix-ui/react-label 2.1.7
++ @radix-ui/react-menubar 1.1.16
++ @radix-ui/react-navigation-menu 1.2.14
++ @radix-ui/react-popover 1.1.15
++ @radix-ui/react-progress 1.1.7
++ @radix-ui/react-radio-group 1.3.8
++ @radix-ui/react-scroll-area 1.2.10
++ @radix-ui/react-select 2.2.6
++ @radix-ui/react-separator 1.1.7
++ @radix-ui/react-slider 1.3.6
++ @radix-ui/react-switch 1.2.6
++ @radix-ui/react-tabs 1.1.13
++ @radix-ui/react-toast 1.2.15
++ @radix-ui/react-toggle 1.1.10
++ @radix-ui/react-toggle-group 1.1.11
++ @radix-ui/react-tooltip 1.2.8
++ @tanstack/react-query 5.85.5
++ cmdk 1.1.1
++ framer-motion 11.18.2 (12.23.12 is available)
++ input-otp 1.4.2
++ lucide-react 0.367.0 (0.541.0 is available)
++ next-themes 0.3.0 (0.4.6 is available)
++ react-hook-form 7.62.0
++ react-resizable-panels 2.1.9 (3.0.5 is available)
++ react-router-dom 6.30.1 (7.8.2 is available)
++ recharts 2.15.4 (3.1.2 is available)
++ sonner 1.7.4 (2.0.7 is available)
++ vaul 0.9.9 (1.1.2 is available)
+
+devDependencies:
++ @types/node 20.19.11 (24.3.0 is available)
++ @types/react 18.3.24 (19.1.11 is available)
++ @types/react-dom 18.3.7 (19.1.7 is available)
++ @typescript-eslint/eslint-plugin 7.18.0 (8.40.0 is available)
++ @typescript-eslint/parser 7.18.0 (8.40.0 is available)
++ @vitejs/plugin-react 4.7.0 (5.0.1 is available)
++ eslint 8.57.1 (9.34.0 is available) deprecated
++ eslint-plugin-react-hooks 4.6.2 (5.2.0 is available)
++ eslint-plugin-react-refresh 0.4.20
++ typescript 5.9.2
++ vite 5.4.19 (7.1.3 is available)
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: esbuild.                                            │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 45s using pnpm v10.15.0
+
+> healthvibe-wellness-app@0.0.0 lint /workspace/shadcn-ui
+> eslint .
+
+
+Oops! Something went wrong! :(
+
+ESLint: 8.57.1
+
+TypeError: Error while loading rule '@typescript-eslint/no-unused-expressions': Cannot read properties of undefined (reading 'allowShortCircuit')
+Occurred while linting /workspace/shadcn-ui/vite.config.ts
+    at Object.create (/workspace/shadcn-ui/node_modules/.pnpm/eslint@9.31.0/node_modules/eslint/lib/rules/no-unused-expressions.js:85:5)
+    at create (/workspace/shadcn-ui/node_modules/.pnpm/@typescript-eslint+eslint-plugin@8.38.0_@typescript-eslint+parser@8.38.0_eslint@9.31.0_typescript@5.8.3/node_modules/@typescript-eslint/eslint-plugin/dist/rules/no-unused-expressions.js:30:32)
+    at Object.create (/workspace/shadcn-ui/node_modules/.pnpm/@typescript-eslint+utils@8.38.0_eslint@9.31.0_typescript@5.8.3/node_modules/@typescript-eslint/utils/dist/eslint-utils/RuleCreator.js:31:20)
+    at createRuleListeners (/workspace/shadcn-ui/node_modules/.pnpm/eslint@8.57.1/node_modules/eslint/lib/linter/linter.js:895:21)
+    at /workspace/shadcn-ui/node_modules/.pnpm/eslint@8.57.1/node_modules/eslint/lib/linter/linter.js:1066:110
+    at Array.forEach (<anonymous>)
+    at runRules (/workspace/shadcn-ui/node_modules/.pnpm/eslint@8.57.1/node_modules/eslint/lib/linter/linter.js:1003:34)
+    at Linter._verifyWithFlatConfigArrayAndWithoutProcessors (/workspace/shadcn-ui/node_modules/.pnpm/eslint@8.57.1/node_modules/eslint/lib/linter/linter.js:1730:31)
+    at Linter._verifyWithFlatConfigArray (/workspace/shadcn-ui/node_modules/.pnpm/eslint@8.57.1/node_modules/eslint/lib/linter/linter.js:1861:21)
+    at Linter.verify (/workspace/shadcn-ui/node_modules/.pnpm/eslint@8.57.1/node_modules/eslint/lib/linter/linter.js:1433:65)
+ ELIFECYCLE  Command failed with exit code 2.

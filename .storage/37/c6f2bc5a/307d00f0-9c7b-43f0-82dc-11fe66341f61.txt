@@ -1,0 +1,18 @@
+$ pnpm run build
+
+> healthvibe-wellness-app@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+src/components/ui/breadcrumb.tsx(2,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+src/components/ui/button.tsx(2,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+src/components/ui/form.tsx(3,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+src/components/ui/sidebar.tsx(2,22): error TS2307: Cannot find module '@radix-ui/react-slot' or its corresponding type declarations.
+vite.config.ts(2,19): error TS2307: Cannot find module '@vitejs/plugin-react-swc' or its corresponding type declarations.
+vite.config.ts(4,35): error TS2307: Cannot find module '@metagptx/vite-plugin-source-locator' or its corresponding type declarations.
+vite.config.ts(7,29): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to parameter of type 'UserConfigExport'.
+      Type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to type 'UserConfigFnObject'.
+        Type 'UserConfigExport' is not assignable to type 'UserConfig'.
+          Type 'Promise<UserConfig>' has no properties in common with type 'UserConfig'.
+ ELIFECYCLE  Command failed with exit code 1.

@@ -1,0 +1,12 @@
+$ pnpm run build
+
+> healthvibe-wellness-app@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+vite.config.ts(7,29): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to parameter of type 'UserConfigExport'.
+      Type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to type 'UserConfigFnObject'.
+        Type 'UserConfigExport' is not assignable to type 'UserConfig'.
+          Type 'Promise<UserConfig>' has no properties in common with type 'UserConfig'.
+ ELIFECYCLE  Command failed with exit code 2.

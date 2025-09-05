@@ -1,0 +1,13 @@
+$ cd /workspace/shadcn-ui
+$ cd /workspace/shadcn-ui && pnpm i && pnpm run lint
+
+ WARN  Ignoring broken lockfile at /workspace/shadcn-ui/node_modules/.pnpm: Lockfile /workspace/shadcn-ui/node_modules/.pnpm/lock.yaml not compatible with current pnpm
+ WARN  Ignoring broken lockfile at /workspace/shadcn-ui: Lockfile /workspace/shadcn-ui/pnpm-lock.yaml not compatible with current pnpm
+Progress: resolved 1, reused 0, downloaded 0, added 0
+ ERR_PNPM_FETCH_404  GET https://registry.npmjs.org/@radix-ui%2Freact-sheet: Not Found - 404
+
+This error happened while installing a direct dependency of /workspace/shadcn-ui
+
+@radix-ui/react-sheet is not in the npm registry, or you have no permission to fetch it.
+
+No authorization header was set for the request.

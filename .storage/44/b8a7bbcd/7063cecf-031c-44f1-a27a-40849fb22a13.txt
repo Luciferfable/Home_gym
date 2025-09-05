@@ -1,0 +1,82 @@
+$ pnpm run build
+
+> healthvibe-wellness-app@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+vite.config.ts(7,29): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to parameter of type 'UserConfigExport'.
+      Type '({ mode }: ConfigEnv) => UserConfigExport' is not assignable to type 'UserConfigFnObject'.
+        Type 'UserConfigExport' is not assignable to type 'UserConfig'.
+          Type 'Promise<UserConfig>' has no properties in common with type 'UserConfig'.
+ ELIFECYCLE  Command failed with exit code 2.
+$ pnpm run build
+
+
+> healthvibe-wellness-app@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 8 modules transformed.
+x Build failed in 498ms
+error during build:
+[vite:css] [postcss] Cannot find module '@tailwindcss/aspect-ratio'
+Require stack:
+- /workspace/shadcn-ui/tailwind.config.ts
+file: /workspace/shadcn-ui/src/index.css:undefined:NaN
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1144:15)
+    at Function.resolve (node:internal/modules/helpers:187:19)
+    at _resolve (/workspace/shadcn-ui/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:246378)
+    at jiti (/workspace/shadcn-ui/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249092)
+    at /workspace/shadcn-ui/tailwind.config.ts:3:20
+    at evalModule (/workspace/shadcn-ui/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:251913)
+    at jiti (/workspace/shadcn-ui/node_modules/.pnpm/jiti@1.21.7/node_modules/jiti/dist/jiti.js:1:249841)
+    at /workspace/shadcn-ui/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/load-config.js:52:26
+    at loadConfig (/workspace/shadcn-ui/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/load-config.js:62:6)
+    at getTailwindConfig (/workspace/shadcn-ui/node_modules/.pnpm/tailwindcss@3.4.17/node_modules/tailwindcss/lib/lib/setupTrackingContext.js:71:116)
+ ELIFECYCLE  Command failed with exit code 1.
+$ pnpm add @tailwindcss/aspect-ratio
+
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 1, reused 1, downloaded 0, added 0
+ WARN  deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+Progress: resolved 90, reused 90, downloaded 0, added 0
+ WARN  6 deprecated subdependencies found: @humanwhocodes/config-array@0.13.0, @humanwhocodes/object-schema@2.0.3, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2, rollup-plugin-terser@7.0.2
+Progress: resolved 471, reused 422, downloaded 0, added 0
+Packages: +1
++
+Progress: resolved 471, reused 422, downloaded 0, added 1, done
+ WARN  Issues with peer dependencies found
+.
+└─┬ @metagptx/vite-plugin-source-locator 0.0.6
+  └─┬ rollup-plugin-terser 7.0.2
+    └── ✕ unmet peer rollup@^2.0.0: found 4.48.0
+
+dependencies:
++ @tailwindcss/aspect-ratio 0.4.2
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: @metagptx/vite-plugin-source-locator, @swc/core.    │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 5.2s using pnpm v10.15.0
+$ pnpm run build
+
+
+> healthvibe-wellness-app@0.0.0 build /workspace/shadcn-ui
+> tsc -b && vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 1952 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.87 kB │ gzip:   0.44 kB
+dist/assets/index-CSzv_Kx9.css   72.79 kB │ gzip:  12.16 kB
+dist/assets/index-D-pRfok3.js   481.12 kB │ gzip: 149.01 kB
+✓ built in 6.13s
